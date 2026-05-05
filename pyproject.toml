@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "timely-backend"
+version = "0.1.0"
+description = "Timely School — Intelligent school timetable generator API"
+authors = []
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "3.12.3"
+fastapi = {version = "0.136.1", extras = ["standard"]}
+pydantic-settings = "2.13.1"
+fastapi-pagination = "0.15.12"
+slowapi = "0.1.9"
+
+[tool.poetry.group.dev.dependencies]
+python-dotenv = "1.2.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
